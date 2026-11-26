@@ -22,6 +22,7 @@ export default function Home() {
        Welcome. I'm a CS + Math major at CMU. I've interned as a trader and
         was a <a href="https://www.cs.cmu.edu/~fsaad/teaching/15259-f25/" target="_blank" rel="noopener noreferrer" className="text-emerald-500 font-semibold rounded">TA</a> for 
         a probability class. Below is a collection of my work and interests.
+        If you're bored and interested in reading one of my longer works, check out <a href="https://github.com/HeuristicHari/LongPDFs" target="_blank" rel="noopener noreferrer" className="text-emerald-500 font-semibold rounded">LongPDFs</a>.
     
       </div>
 		</div>

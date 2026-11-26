@@ -3,6 +3,7 @@ import { SHOW as SHOW_SHARPE } from '../pages/poker/Sharpe_Ratio';
 import { SHOW as SHOW_ADAPTIVE } from '../pages/poker/Exploiting_Adaptive_Strategies';
 import { SHOW as SHOW_CONSTRUCTIONS } from '../pages/poker/Constructions';
 import { SHOW as SHOW_ADVICE } from '../pages/tichu/On_advice_given_online';
+import { SHOW as SHOW_DODGR } from '../pages/tichu/Dod.gr_Ladder_Exploits';
 import { SHOW as SHOW_FICKLE } from '../pages/nash_equilibria/Even_2-Player_Nash_Equilibria_are_Fickle';
 import { SHOW as SHOW_MULTIPLAYER } from '../pages/nash_equilibria/Multiplayer_Equilibria_and_Dominant_Strategies';
 
@@ -21,6 +22,7 @@ export const tree = [
   ]},
   { title: "Tichu", id: "tichu", children: [
     { title: "On advice given online", href: "/On_advice_given_online", show: () => SHOW_ADVICE },
+    { title: "Dod.gr Ladder Exploits", href: "/Dod.gr_Ladder_Exploits", show: () => SHOW_DODGR },
   ]},
   { title: "Nash Equilibria", id: "nash_equilibria", children: [
     { title: "Even 2-Player Nash Equilibria are Fickle", href: "/Even_2-Player_Nash_Equilibria_are_Fickle", show: () => SHOW_FICKLE },

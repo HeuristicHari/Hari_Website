@@ -10,16 +10,8 @@ function Navbar() {
                     <Link href = "/" className= "float-left text-primary-900 font-semibold text-3xl md:text-5xl tracking-tight transform hover:scale-110 transition duration-300">
                          &ensp; Hari Desikan
                          
-                    </Link>     
-                        {/* <Link
-                        href="../ResumeWebsite.pdf"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="float-right py-5 scale-150">
-          
-                        <img src="/resume.svg" alt="Resume" className={styles.logo} />
-                        </Link> */}
-                    
+                    </Link>
+
                     <p className= "float-right">&ensp; &emsp;</p>
                         <Link
                         href="https://github.com/HeuristicHari"

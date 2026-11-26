@@ -25,7 +25,7 @@ export default function Home() {
     
       </div>
 		</div>
-    <div className="grid grid-cols-3">
+    <div className="grid grid-cols-2 justify-items-center">
           {/* <Tile
             title="About me"
             content={<p>Random facts</p>}
@@ -49,20 +49,6 @@ export default function Home() {
             link="/problems_page"
             bg={2}
           />
-          <Tile
-            title="Jane Street Probability Cards"
-            link="/JS_Probability_Playing_Cards_10_17.pdf"
-            bg={3}
-            content={<div><div className='text-md'>The only solutions online, I think</div> <img src='/Images/QQ.png' className='sm:w-16 lg:w-44 sm:my-1  sm:mx-14 lg:mx-14 my-4'></img></div>}
-          />
-
-          <Tile
-            title="Research"
-            link="/Hari_Research_Ultrasound.pdf"
-            bg={0}
-            content={<div><div className='text-md my-1'>Pretty graphs, Ultrasound images</div> <img src='/Images/3D-Research.png' className=' my-11 sm:w-20 sm:my-2 sm:mx-9 lg:w-48 lg:mx-12 lg:my-7'></img></div>}
-          />
-
           <Tile
             title="Games"
             content = {<div><div className='text-md my-1'>My life as a history of fun games</div> <img src ='/Images/UTTT.png' className = ' text-center sm:w-20  lg:w-40 lg:mx-16 lg:my-9'></img></div>}  
